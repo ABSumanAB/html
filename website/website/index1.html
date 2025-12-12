@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>website</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+
+        nav{
+            background-color: rgb(0, 0, 0);
+            color: rgb(255, 255, 255);
+            padding:  10px 10px;
+            display: flex;
+            justify-content: space-between; 
+            /* this and below work only when display flex is used */
+            align-items: center; //
+        }
+        nav ul{
+            list-style: none;
+            /* no dot will display */
+            display: flex;
+            /* gap need display flex */
+            gap: 20px;
+        }
+        nav a{
+            text-decoration: none;
+            color: rgb(249, 248, 247);
+            font-weight: bold;
+        }
+
+        .sec{
+            padding: 80px 20px;
+            text-align: center;
+            background-color: bisque;
+        }
+
+        .btn{
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: rgb(177, 173, 173);
+            color: rgb(86, 2, 2);
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+
+        .section{
+            padding: 60px 20px;
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        .course-con{
+            display:flex;
+            gap: 20px;
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .course{
+            padding: 20px;
+            background-color: antiquewhite;
+            border-radius: 5px;
+            box-shadow:0px 2px 2px;
+        }
+        .sectcourses{
+            background-color: bisque;
+        }
+
+        .contact-form{
+            max-width: 500px;
+            margin: auto;
+            text-align:left;
+        }
+
+        .contact-form input,.contact-form textarea{
+            width: 100%;
+            padding: 10px 0;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid ;
+        }
+
+        footer{
+            text-align: center;
+            padding: 20px;
+            background-color: rgb(0, 0, 0);
+            color: rgb(255, 255, 255);
+            padding: 10px 10px;
+            margin-top: 20px;
+        }   
+
+    </style>
+</head>
+<body>
+    <nav>
+        <h2>My college</h2>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#contact">contact us</a></li>
+        </ul>
+    </nav>
+    <section class="sec">
+        <h1>
+            Welcome to my college
+        </h1>
+        <p>
+            This is my college website. Here you can find information about our courses, faculty, and campus life. We are committed to providing quality education and fostering a supportive community for our students.
+        </p>
+        <a class="btn" href="#coureses">Explore cources</a>
+    </section>
+    <section id="about" class="section">
+        <h2>About Us</h2>
+        <P>we provide a excellent education and support </P>
+
+    </section>
+    <section id="coureses" class="sectcourses">
+        <h2>our courses</h2>
+        <div class="course-con">
+            <div class="course">
+                <h3>computer science</h3>
+                <p>learn programming languages, data structures, algorithms, and software development.</p>
+            </div>
+            <div class="course">
+                <h3>business administration</h3>
+                <p>study management, marketing, finance, and entrepreneurship.</p>
+            </div>
+            <div class="course">
+                <h3>psychology</h3>
+                <p>explore human behavior, cognition, and mental health.</p>
+            </div>
+             <div class="course">
+                <h3>engineering</h3>
+                <p>covering various disciplines such as mechanical, electrical, civil, and more.</p>
+        </div> 
+        </div>
+       
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Contact Us</h2>
+        <div class="contact-form">
+            <label for="Name">Name :</label>
+            <input type="text" placeholder="Enter the Name" required>
+
+            <label for="Email">Email :</label>
+            <input type="email" placeholder="Enter the Email" required>
+
+            <label for="">Message</label>
+            <textarea rows="4" name="" id=""></textarea>
+
+            <a href="a" class="btn" style="display: block; text-align: center;"> submit</a>
+        </div>
+
+    </section>
+    <footer>&copy; 2025 copy  right reserved</footer>
+</body>
+</html>
